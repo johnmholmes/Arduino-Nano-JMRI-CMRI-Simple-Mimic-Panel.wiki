@@ -6,4 +6,4 @@
 
 - The equipment I am using can be used with a Usb cable or RS485 bus More details will be added shortly
 
-![Screenshot 2024-01-02 100139](https://github.com/johnmholmes/Arduino-Nano-JMRI-CMRI-Simple-Mimic-Panel/assets/60571002/5a99eca2-2066-473e-8fbc-6c9e08617c3c)
+![Screenshot 2024-01-02 100610](https://github.com/johnmholmes/Arduino-Nano-JMRI-CMRI-Simple-Mimic-Panel/assets/60571002/7d563fff-af3c-4b44-a01f-69c918564f0f)
