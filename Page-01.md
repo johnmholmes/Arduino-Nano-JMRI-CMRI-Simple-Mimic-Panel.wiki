@@ -1,10 +1,4 @@
-With the new year just starting I wanted to revisit my original plans for the layout. At times last year I found myself getting side tracked with other layout control buses, which took my attention away from progressing the electronic side of the layout.
-
-While I had been looking into various systems I feel for this layout the path I had already decided on was the best way to move forward with this year. CMRI is the easiest protocol to work with Arduino’s or ESP32 or Pi Pico’s in my humble opinion.
-
-The reason for the investigations was due to the fact I was changing to a more local module approach for the layout, so it seemed to make sense to take a look at other systems. The last few weeks I needed to consider my position and thought hard on the best out come for me.
-
-I will still investigate and document the can bus side as this is something I want to use for a none railway related project. The Cbus project has been put on hold for the next few months. As I want to spend the nest 2 months on getting more of the layout fully operational. As well as scenic work progressed.
+## Introduction
 
 The first thing I wish to tackle is this simple mimic panel for the dock area of the layout. This use to be connected to JMRI via a usb lead, and functioned well. I have now decided to remove the usb lead and use a RS485 module to connect to the layout control bus.
 
@@ -25,6 +19,9 @@ In the first row you will notice we have given the node a number of 25, for the 
 We then have five columns, with the heading for holding the, variable names, location, node number, event number, and Arduino pin
 
 you must also take note when it comes to the inputs, the event numbers look the same, however they seen differently by jmri. hence d1 p1 has the same number 25001, but uses pin A 0, on the Arduino.
+
+
+## The sketch
 
 Here in the Arduino I d e. we can see line 29, we include the, cmri dot h, library. this does all the hard work for us.
 
